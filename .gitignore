@@ -1,0 +1,10 @@
+AppData/
+NTUSER.DAT*
+ntuser.*
+*.log
+.anaconda/
+.conda/
+.vscode/
+Documents/
+Downloads/
+OneDrive/
